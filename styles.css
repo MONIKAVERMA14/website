@@ -714,3 +714,29 @@
     border-radius:22px;
   }
 }
+
+
+/* 2026-11-29: further reduce homepage hero portrait */
+@media(min-width:901px){
+  .home-hero-grid{
+    grid-template-columns:minmax(0,1.38fr) minmax(285px,.62fr);
+    min-height:520px;
+  }
+  .home-hero-portrait{
+    min-height:455px;
+    max-height:455px;
+    margin:34px 48px 34px 0;
+  }
+}
+@media(max-width:900px){
+  .home-hero-portrait{
+    min-height:430px;
+    margin:0 34px 32px;
+  }
+}
+@media(max-width:600px){
+  .home-hero-portrait{
+    min-height:370px;
+    margin:0 22px 26px;
+  }
+}
