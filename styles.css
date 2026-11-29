@@ -740,3 +740,36 @@
     margin:0 22px 26px;
   }
 }
+
+
+/* 2026-11-29: smaller career hero with side-profile analytics visual */
+@media(min-width:901px){
+  .career-hero-grid{
+    grid-template-columns:minmax(0,1.42fr) minmax(300px,.58fr);
+    min-height:540px;
+  }
+  .career-hero-portrait{
+    min-height:470px;
+    max-height:470px;
+    margin:34px 46px 34px 0;
+    border-radius:26px;
+    box-shadow:0 20px 50px rgba(13,47,40,.14);
+  }
+  .career-hero-portrait>img{
+    object-position:48% 38%;
+  }
+}
+@media(max-width:900px){
+  .career-hero-portrait{
+    min-height:430px;
+    margin:0 30px 32px;
+    border-radius:24px;
+  }
+}
+@media(max-width:600px){
+  .career-hero-portrait{
+    min-height:360px;
+    margin:0 18px 26px;
+    border-radius:22px;
+  }
+}
